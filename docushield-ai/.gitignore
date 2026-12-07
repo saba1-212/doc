@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+backend/storage/
+backend/ml/artifacts/
+# Node
+frontend/node_modules/
+frontend/dist/
